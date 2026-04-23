@@ -1,5 +1,7 @@
 # ProofLayer
 
+**Contact:** maheswar141203@gmail.com · Telegram [@maheswar1412](https://t.me/maheswar1412)
+
 On-chain milestone escrow that releases funds when proof is verified — no managers, no lawyers, no trust required. Every completed milestone mints a soulbound credential to the builder's wallet.
 
 **Deployed on Sepolia:**
